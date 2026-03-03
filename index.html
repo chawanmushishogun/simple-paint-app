@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Paint</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1 class="app-title">Simple Paint</h1>
+      </header>
+
+      <main class="app-main">
+        <aside class="toolbar">
+          <section class="toolbar-group">
+            <label class="toolbar-label">色</label>
+            <input id="colorPicker" type="color" value="#2f80ed" />
+          </section>
+
+          <section class="toolbar-group">
+            <label class="toolbar-label">太さ</label>
+            <input id="sizeRange" type="range" min="1" max="40" value="8" />
+            <div class="size-indicator">
+              <span id="sizeValue">8</span> px
+            </div>
+          </section>
+
+          <section class="toolbar-group buttons">
+            <button id="penButton" class="btn primary" data-tool="pen">
+              ペン
+            </button>
+            <button id="eraserButton" class="btn" data-tool="eraser">
+              消しゴム
+            </button>
+          </section>
+
+          <section class="toolbar-group buttons">
+            <button id="clearButton" class="btn ghost">
+              全消去
+            </button>
+            <button id="downloadButton" class="btn ghost">
+              画像を保存
+            </button>
+          </section>
+        </aside>
+
+        <section class="canvas-wrapper">
+          <canvas id="canvas"></canvas>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>ドラッグして線を描画できます。タッチ操作にも対応しています。</span>
+      </footer>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
+
